@@ -1,12 +1,12 @@
 {
-  "timestamp": 1796981191,
+  "timestamp": 1797043255,
   "results": [
     {
       "name": "Hauptwebsite",
       "url": "https://therealgeo.de",
       "up": true,
       "status_code": 200,
-      "latency_ms": 327.18,
+      "latency_ms": 355.99,
       "error": ""
     },
     {
@@ -14,7 +14,7 @@
       "url": "https://status.therealgeo.de",
       "up": true,
       "status_code": 200,
-      "latency_ms": 362.83,
+      "latency_ms": 403.95,
       "error": ""
     }
   ]
